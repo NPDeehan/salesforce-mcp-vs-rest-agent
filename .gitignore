@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-png
+*.local
+.slidev
+*.pdf
+
+# Anything private to one run of this deck: customer material, internal screenshots,
+# notes you don't want on a public site. Keep it here and it stays on your machine.
+private/
+
+# Dev server log
+.dev.log
+
+# Source material for this deck, deliberately not published.
+# The run history names the preprod sandbox, the request text of real runs and an
+# internal security note; the root .bpmn is the unsanitised export, still carrying
+# the real Salesforce host and credential id. The deck needs neither: it renders
+# bpmn/sf-opp-agent.bpmn, which has both scrubbed.
+sf-opp-agent-run-history.md
+SF Opp Agent.bpmn
