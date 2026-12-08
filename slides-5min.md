@@ -44,6 +44,10 @@ src: ./pages/en/5min/01-evidence.md
 ---
 
 ---
+src: ./pages/en/shared/cost.md
+---
+
+---
 src: ./pages/en/5min/02-verdict.md
 ---
 

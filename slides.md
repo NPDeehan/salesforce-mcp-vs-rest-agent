@@ -45,5 +45,9 @@ src: ./pages/en/15min/02-criteria.md
 ---
 
 ---
+src: ./pages/en/shared/cost.md
+---
+
+---
 src: ./pages/en/15min/03-conclusion.md
 ---
