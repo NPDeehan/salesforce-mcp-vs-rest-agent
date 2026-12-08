@@ -29,13 +29,21 @@ layout: cover
 Two ways to connect an AI agent to Salesforce, compared on design, go-live and maintenance.
 
 ---
-src: ./pages/en/00-intro.md
+src: ./pages/en/15min/00-intro.md
 ---
 
 ---
-src: ./pages/en/01-criteria.md
+src: ./pages/en/shared/process.md
 ---
 
 ---
-src: ./pages/en/02-conclusion.md
+src: ./pages/en/15min/01-evidence.md
+---
+
+---
+src: ./pages/en/15min/02-criteria.md
+---
+
+---
+src: ./pages/en/15min/03-conclusion.md
 ---

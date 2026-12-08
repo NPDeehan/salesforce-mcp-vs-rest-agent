@@ -4,8 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "slidev --open",
+    "dev:5min": "slidev slides-5min.md --open",
     "build": "slidev build",
+    "build:5min": "slidev build slides-5min.md --out dist/5min",
     "export": "slidev export --timeout 120000 --wait 1500",
+    "export:5min": "slidev export slides-5min.md --timeout 120000 --wait 1500",
     "export:png": "slidev export --format png --timeout 120000 --wait 1500 --output dist-png"
   },
   "devDependencies": {
